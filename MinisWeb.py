@@ -82,7 +82,6 @@ def scan_subdomain(subdomain, base_domain, verbose=False):
         vprint(f"No HTTP response from {full_domain}", verbose)
 
 def parse_args():
-    print(Fore.WHITE + BANNER)
     parser = argparse.ArgumentParser(description="Mini Web Recon")
     parser.add_argument("-d", "--domain", required=True, help="Target domain")
     parser.add_argument("-w", "--wordlist", help="Subdomain wordlist file")
